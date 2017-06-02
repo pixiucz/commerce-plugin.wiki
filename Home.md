@@ -5,9 +5,9 @@
 * **Checkout** - Includes Cart component, Customer component. Implements one-page-checkout approach. Let Customer select Carrier, Payment method. 
 * **Customer (extended Rainlab.User Account Component)** - Extension with invoicing and delivery data. 
 
-# Controllers
+# Controllers features
 * **Orders**
-bla
+** Status of the order
 * **Products**
 * **Customers**
 * **Settings**
