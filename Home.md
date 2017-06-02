@@ -7,7 +7,9 @@
 
 # Controllers features
 * **Orders**
-** Status of the order
+..* Status of the order
+..* Order post manipulation
+..* Invoice and storno invoice generator
 * **Products**
 * **Customers**
 * **Settings**
