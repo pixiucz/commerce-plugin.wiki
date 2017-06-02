@@ -5,17 +5,27 @@
 * **Checkout** - Includes Cart component, Customer component. Implements one-page-checkout approach. Let Customer select Carrier, Payment method. 
 * **Customer (extended Rainlab.User Account Component)** - Extension with invoicing and delivery data. 
 
-# Controllers features
+# Admin features
 * **Orders**
-    * Status of the order
-    * Order post manipulation
-    * Invoice and storno invoice generator
+    * Order list with posibility to create new order manually
+    * Carrier and payment settings
+    * Customer settings
+    * Order products manipulation
+    * Invoice and storno invoice generatora
+    * Storage management
 * **Products**
     * Image gallery for product
     * Variant widget(with feature to group by variant(ex. Color) on front-end)
     * Image variant manipulation(add profile image and subset of images)
+    * Storage management
 * **Customers**
 * **Settings**
     * **Categories**
     * **Carriers and Payment methods**
     * **Attributes**
+S
+
+****
+
+# Future features
+Side-menu multi level
