@@ -11,6 +11,9 @@
     * Order post manipulation
     * Invoice and storno invoice generator
 * **Products**
+    * Image gallery for product
+    * Variant widget(with feature to group by variant(ex. Color) on front-end)
+    * Image variant manipulation(add profile image and subset of images)
 * **Customers**
 * **Settings**
     * **Categories**
