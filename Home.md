@@ -11,6 +11,5 @@
 * **Customers**
 * **Settings**
     * **Categories**
-    * **Carriers**
-    * **Payment methods**
+    * **Carriers and Payment methods**
     * **Attributes**
