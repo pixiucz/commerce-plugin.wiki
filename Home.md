@@ -11,19 +11,22 @@
     * Carrier and payment settings
     * Customer settings
     * Order products manipulation
-    * Invoice and storno invoice generatora
-    * Storage management
+    * Invoice and storno invoice generator
+    * Stock management
 * **Products**
+    * Detail
+    * Prices
     * Image gallery for product
     * Variant widget(with feature to group by variant(ex. Color) on front-end)
     * Image variant manipulation(add profile image and subset of images)
-    * Storage management
-* **Customers**
-* **Settings**
-    * **Categories**
-    * **Carriers and Payment methods**
-    * **Attributes**
-S
+    * Stock management
+* **Categories** - Tree category system with order
+* **Customers** - User rainlab... plus extension for addresses and user history
+* **Carriers and Payment methods** Create and set only post and on cash delivery
+* **Taxes**
+* Order workflow(via statuses)
+    * Mail templates
+    * Stock changes
 
 ****
 
