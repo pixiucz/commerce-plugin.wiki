@@ -31,4 +31,5 @@
 ****
 
 # Future features
-Side-menu multi level
+* Side-menu multi level
+* Product category selector as vue-based tree widget
