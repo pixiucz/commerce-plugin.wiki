@@ -33,3 +33,4 @@
 # Future features
 * Side-menu multi level
 * Product category selector as vue-based tree widget
+* Category has list with associated products
