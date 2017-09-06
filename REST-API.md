@@ -133,10 +133,99 @@
 
 # **Product**
 
-## **/product-variant**
+## **/product-variant [array variant]**
 
 * **Method:**
   `GET`
+
+```json
+{
+        "id": 22,
+        "slug": "apple-iphone-8-11-modra-256-gb",
+        "ean": "0",
+        "product_id": 11,
+        "in_stock": 1,
+        "price": 3199900,
+        "specifications": null,
+        "created_at": "2017-08-30 09:48:13",
+        "attributes": [
+            {
+                "value": "Modra",
+                "attribute_group_id": 1,
+                "name": "Barva"
+            },
+            {
+                "value": "256 GB",
+                "attribute_group_id": 2,
+                "name": "Pamet"
+            }
+        ],
+        "primary_picture": {
+            "id": 10,
+            "disk_name": "59a68a2499ad5236419031.jpg",
+            "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/249/59a68a2499ad5236419031.jpg",
+            "extension": ""
+        },
+        "images": [
+            {
+                "disk_name": "59a68a2437b7f313553020.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/243/59a68a2437b7f313553020.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 8
+                }
+            },
+            {
+                "disk_name": "59a68a2437b75156965391.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/243/59a68a2437b75156965391.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 9
+                }
+            },
+            {
+                "disk_name": "59a68a2499ad5236419031.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/249/59a68a2499ad5236419031.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 10
+                }
+            },
+            {
+                "disk_name": "59a68a249f7ee413484757.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/249/59a68a249f7ee413484757.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 11
+                }
+            }
+        ],
+        "brand_name": "Apple",
+        "product_name": "iPhone 8",
+        "tax_rate": 21,
+        "tax_name": "Zakladni sazba",
+        "decomposite_on": [
+            {
+                "attribute_group_id": 1,
+                "pivot": {
+                    "product_id": 11,
+                    "attribute_group_id": 1
+                }
+            },
+            {
+                "attribute_group_id": 2,
+                "pivot": {
+                    "product_id": 11,
+                    "attribute_group_id": 2
+                }
+            }
+        ]
+    }
+```
 
 ## **/product-variant/{id}**
 
@@ -145,6 +234,60 @@
 
 # **Show User**
 Returns json data about a single user.
+
+## **/user/login**
+
+* **Method:**
+  `POST`
+
+```json
+{
+    "msg": "Success"
+}
+```
+
+## **/user/register**
+
+* **Method:**
+  `POST`
+
+```json
+{
+    "msg": "Success"
+}
+```
+
+## **/user**
+
+* **Method:**
+  `GET`
+
+```json
+{
+    "msg": "Uživatel kuba@jurcik.cz.",
+    "user": {
+        "id": 1,
+        "username": "kuba@jurcik.cz",
+        "email": "kuba@jurcik.cz"
+    },
+    "addresses": [
+        {
+            "created_at": "2017-08-28 12:23:36",
+            "updated_at": "2017-08-28 16:47:56",
+            "id": 2,
+            "first_name": "Josef",
+            "last_name": "Vrana",
+            "address": "Nam. prace 123",
+            "city": "Brno",
+            "zip": "620 00",
+            "country": "Czech republic",
+            "ic": null,
+            "dic": null,
+            "user_id": 1
+        },...
+    ]
+}
+```
 
 * **URL**
 
@@ -191,6 +334,41 @@ Returns json data about a single user.
       }
     });
   ```
+
+# **Address**
+
+## **/address/{id}**
+
+* **Method:**
+  `PUT` 
+
+```json
+{
+    "msg": "Success"
+}
+```
+
+## **/address**
+
+* **Method:**
+  `POST` 
+
+```json
+{
+    "msg": "Success"
+}
+```
+
+## **/address/{id}**
+
+* **Method:**
+  `DELETE` 
+
+```json
+{
+    "msg": "Success"
+}
+```
 
 # **Cart**
 
