@@ -232,6 +232,196 @@
 * **Method:**
   `GET`
 
+```json
+{
+    "id": 6,
+    "slug": "apple-ipad-2017-gold-32-gb",
+    "ean": "0",
+    "product_id": 6,
+    "in_stock": 0,
+    "price": 1099900,
+    "specifications": [
+        {
+            "name": "Test",
+            "value": "na variante"
+        }
+    ],
+    "created_at": "2017-08-17 10:30:09",
+    "attributes": [
+        {
+            "value": "Gold",
+            "attribute_group_id": 1,
+            "name": "Barva"
+        },
+        {
+            "value": "32 GB",
+            "attribute_group_id": 2,
+            "name": "Pamet"
+        }
+    ],
+    "primary_picture": {
+        "id": 7,
+        "disk_name": "599c08ce42ed8905940795.jpg",
+        "path": "http://znamky.dev/storage/app/uploads/public/599/c08/ce4/599c08ce42ed8905940795.jpg",
+        "extension": ""
+    },
+    "images": [
+        {
+            "disk_name": "599c07c085f91284592656.jpeg",
+            "path": "http://znamky.dev/storage/app/uploads/public/599/c07/c08/599c07c085f91284592656.jpeg",
+            "extension": "",
+            "pivot": {
+                "variant_id": 6,
+                "system_file_id": 6
+            }
+        },
+        {
+            "disk_name": "599c08ce42ed8905940795.jpg",
+            "path": "http://znamky.dev/storage/app/uploads/public/599/c08/ce4/599c08ce42ed8905940795.jpg",
+            "extension": "",
+            "pivot": {
+                "variant_id": 6,
+                "system_file_id": 7
+            }
+        }
+    ],
+    "categories": [
+        [
+            {
+                "id": 4,
+                "name": "Tablety",
+                "slug": "tablety"
+            },
+            {
+                "id": 6,
+                "name": "Prenosne",
+                "slug": "prenosne"
+            },
+            {
+                "id": 5,
+                "name": "Pocitace",
+                "slug": "pocitace"
+            }
+        ]
+    ],
+    "brand_name": "Apple",
+    "product_name": "iPad 2017",
+    "tax_rate": 21,
+    "tax_name": "Zakladni sazba",
+    "decomposite_on": [
+        {
+            "attribute_group_id": 1,
+            "pivot": {
+                "product_id": 6,
+                "attribute_group_id": 1
+            }
+        },
+        {
+            "attribute_group_id": 2,
+            "pivot": {
+                "product_id": 6,
+                "attribute_group_id": 2
+            }
+        }
+    ],
+    "otherVariants": [
+        {
+            "id": 6,
+            "created_at": "2017-08-17 10:30:09",
+            "updated_at": "2017-09-05 13:10:41",
+            "product_id": "6",
+            "in_stock": 0,
+            "reserved_stock": 0,
+            "ean": "0",
+            "price": 1099900,
+            "specifications": [
+                {
+                    "name": "Test",
+                    "value": "na variante"
+                }
+            ],
+            "slug": "apple-ipad-2017-gold-32-gb",
+            "brand_name": "Apple",
+            "product_name": "iPad 2017",
+            "tax_rate": "21",
+            "tax_name": "Zakladni sazba",
+            "decomposite_on": [
+                {
+                    "attribute_group_id": 1,
+                    "pivot": {
+                        "product_id": 6,
+                        "attribute_group_id": 1
+                    }
+                },
+                {
+                    "attribute_group_id": 2,
+                    "pivot": {
+                        "product_id": 6,
+                        "attribute_group_id": 2
+                    }
+                }
+            ],
+            "attributes": [
+                {
+                    "id": 1,
+                    "value": "Gold",
+                    "attribute_group_id": 1,
+                    "pivot": {
+                        "variant_id": 6,
+                        "attribute_id": 1,
+                        "group_id": 1
+                    },
+                    "attributegroup": {
+                        "name": "Barva",
+                        "id": 1
+                    }
+                },
+                {
+                    "id": 2,
+                    "value": "32 GB",
+                    "attribute_group_id": 2,
+                    "pivot": {
+                        "variant_id": 6,
+                        "attribute_id": 2,
+                        "group_id": 2
+                    },
+                    "attributegroup": {
+                        "name": "Pamet",
+                        "id": 2
+                    }
+                }
+            ],
+            "primary_picture": {
+                "id": 7,
+                "disk_name": "599c08ce42ed8905940795.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/599/c08/ce4/599c08ce42ed8905940795.jpg",
+                "extension": ""
+            },
+            "images": [
+                {
+                    "disk_name": "599c07c085f91284592656.jpeg",
+                    "path": "http://znamky.dev/storage/app/uploads/public/599/c07/c08/599c07c085f91284592656.jpeg",
+                    "extension": "",
+                    "pivot": {
+                        "variant_id": 6,
+                        "system_file_id": 6
+                    }
+                },
+                {
+                    "disk_name": "599c08ce42ed8905940795.jpg",
+                    "path": "http://znamky.dev/storage/app/uploads/public/599/c08/ce4/599c08ce42ed8905940795.jpg",
+                    "extension": "",
+                    "pivot": {
+                        "variant_id": 6,
+                        "system_file_id": 7
+                    }
+                }
+            ]
+        }       
+    ]
+}
+```
+
 # **Show User**
 Returns json data about a single user.
 
