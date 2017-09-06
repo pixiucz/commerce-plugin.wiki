@@ -75,3 +75,10 @@ Returns json data about a single user.
       }
     });
   ```
+
+# **Cart**
+
+## **/cart**
+
+* **Method:**
+  `POST` 
