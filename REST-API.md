@@ -259,14 +259,251 @@
     });
   ```
 
+# **Product**
 
-**Show User**
-----
+## **/product-variant/{id}**
+  Returns json data about a product.
+
+* **URL**
+
+  /product-variant/{id}
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+    `id=[integer]`
+
+* **Data Params**
+
+   None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:**
+```json
+{
+    "id": 6,
+    "slug": "apple-ipad-2017-gold-32-gb",
+    "ean": "0",
+    "product_id": 6,
+    "in_stock": 0,
+    "price": 1099900,
+    "specifications": [
+        {
+            "name": "Test",
+            "value": "na variante"
+        }
+    ],
+    "created_at": "2017-08-17 10:30:09",
+    "attributes": [
+        {
+            "value": "Gold",
+            "attribute_group_id": 1,
+            "name": "Barva"
+        },
+        {
+            "value": "32 GB",
+            "attribute_group_id": 2,
+            "name": "Pamet"
+        }
+    ],
+    "primary_picture": {
+        "id": 7,
+        "disk_name": "599c08ce42ed8905940795.jpg",
+        "path": "http://znamky.dev/storage/app/uploads/public/599/c08/ce4/599c08ce42ed8905940795.jpg",
+        "extension": ""
+    },
+    "images": [
+        {
+            "disk_name": "599c07c085f91284592656.jpeg",
+            "path": "http://znamky.dev/storage/app/uploads/public/599/c07/c08/599c07c085f91284592656.jpeg",
+            "extension": "",
+            "pivot": {
+                "variant_id": 6,
+                "system_file_id": 6
+            }
+        },
+        {
+            "disk_name": "599c08ce42ed8905940795.jpg",
+            "path": "http://znamky.dev/storage/app/uploads/public/599/c08/ce4/599c08ce42ed8905940795.jpg",
+            "extension": "",
+            "pivot": {
+                "variant_id": 6,
+                "system_file_id": 7
+            }
+        }
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Product doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/product-variant/6",
+      dataType: "json",
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+## **/product-variant**
+  Returns json data about a product.
+
+* **URL**
+
+  /product-variant
+
+* **Method:**
+
+  `GET`
+  
+*  **URL Params**
+
+    None
+
+* **Data Params**
+
+   None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:**
+```json
+{
+        "id": 22,
+        "slug": "apple-iphone-8-11-modra-256-gb",
+        "ean": "0",
+        "product_id": 11,
+        "in_stock": 1,
+        "price": 3199900,
+        "specifications": null,
+        "created_at": "2017-08-30 09:48:13",
+        "attributes": [
+            {
+                "value": "Modra",
+                "attribute_group_id": 1,
+                "name": "Barva"
+            },
+            {
+                "value": "256 GB",
+                "attribute_group_id": 2,
+                "name": "Pamet"
+            }
+        ],
+        "primary_picture": {
+            "id": 10,
+            "disk_name": "59a68a2499ad5236419031.jpg",
+            "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/249/59a68a2499ad5236419031.jpg",
+            "extension": ""
+        },
+        "images": [
+            {
+                "disk_name": "59a68a2437b7f313553020.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/243/59a68a2437b7f313553020.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 8
+                }
+            },
+            {
+                "disk_name": "59a68a2437b75156965391.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/243/59a68a2437b75156965391.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 9
+                }
+            },
+            {
+                "disk_name": "59a68a2499ad5236419031.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/249/59a68a2499ad5236419031.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 10
+                }
+            },
+            {
+                "disk_name": "59a68a249f7ee413484757.jpg",
+                "path": "http://znamky.dev/storage/app/uploads/public/59a/68a/249/59a68a249f7ee413484757.jpg",
+                "extension": "",
+                "pivot": {
+                    "variant_id": 22,
+                    "system_file_id": 11
+                }
+            }
+        ],
+        "brand_name": "Apple",
+        "product_name": "iPhone 8",
+        "tax_rate": 21,
+        "tax_name": "Zakladni sazba",
+        "decomposite_on": [
+            {
+                "attribute_group_id": 1,
+                "pivot": {
+                    "product_id": 11,
+                    "attribute_group_id": 1
+                }
+            },
+            {
+                "attribute_group_id": 2,
+                "pivot": {
+                    "product_id": 11,
+                    "attribute_group_id": 2
+                }
+            }
+        ]
+    }
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Product variant doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/product-variant",
+      dataType: "json",
+      type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+**User**
+## **/user/{id}**
   Returns json data about a single user.
 
 * **URL**
 
-  /users/:id
+  /users/{id}
 
 * **Method:**
 
@@ -327,9 +564,117 @@
 
   ```javascript
     $.ajax({
-      url: "/users/1",
+      url: "/user/1",
       dataType: "json",
       type : "GET",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+## **/user/login**
+  Returns json data about a single user.
+
+* **URL**
+
+  /users/login
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+{
+    "msg": "Uživatel kuba@jurcik.cz přihlášen."
+}
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "User doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/user/login",
+      dataType: "json",
+      type : "POST",
+      success : function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+## **/user/login**
+  Returns json data about a single user.
+
+* **URL**
+
+  /users/register
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+   None
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+```json
+{
+    "msg": "Success"
+}
+```
+ 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "User doesn't exist" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "You are unauthorized to make this request." }`
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: "/user/register",
+      dataType: "json",
+      type : "POST",
       success : function(r) {
         console.log(r);
       }
@@ -399,7 +744,7 @@
 
 * **Method:**
 
-  `PUT`
+  `POST`
   
 *  **URL Params**
 
@@ -451,7 +796,7 @@
 
 * **Method:**
 
-  `PUT`
+  `DELETE`
   
 *  **URL Params**
 
